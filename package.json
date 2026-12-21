@@ -8,4 +8,7 @@
     "mongodb": "^6.3.0"
   },
   "scripts": {
-    "start": "
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  }
+}
